@@ -47,4 +47,7 @@ More to come soon!
 * bClampHomeServerXP -- limit levelling to a certain amount on a homeserver (requires that the server is also a homeserver)
 * ClampHomeServerXPLevel -- what level to limit XP to on this homeserver.
 
+## Current Gotchas 
+* You must explicitly File->Save to save the project. Exporting does not save the project as is. This is likely to change in the future
+
 More to come soon!
